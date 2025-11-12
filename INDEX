@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delicious Bites | Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body bgcolor="#1359body>
+  <header>
+    <h1>🍴 Delicious Bites</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#" class="active">Menu</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-container">
+
+      <div class="menu-item">
+        <img src="https://via.placeholder.com/150" alt="Burger">
+        <h3>Classic Burger</h3>
+        <p>Juicy grilled beef patty with cheese and fresh veggies.</p>
+        <span>₹99<Indian>
+      </div>
+
+      <div class="menu-item">
+        <img src="https://via.placeholder.com/150" alt="Pizza">
+        <h3>Margherita Pizza</h3>
+        <p>Fresh mozzarella, basil, and tomato sauce on crispy dough.</p>
+        <indian145></indian145>
+      </div>
+
+      <div class="menu-item">
+        <img src="https://via.placeholder.com/150" alt="Pasta">
+        <h3>Spaghetti Alfredo</h3>
+        <p>Creamy Alfredo sauce with garlic and parmesan.</₹99
+        <Indian>
+      </div>
+
+      <div class="menu-item">
+        <img src="https://via.placeholder.com/150" alt="Salad">
+        <h3>Caesar Salad<₹120
+        <p>Crisp romaine lettuce with Caesar dressing and croutons.</p>
+        <Indian120></Indian120>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Delicious Bites. All rights reserved.</p>
+  </footer>
+</body>
+</html>
